@@ -16,7 +16,7 @@ Sejak 1 Juli 2025, **AntarRasa** (layanan pesan antar makanan se-Bandung Raya) m
 Analisis ini mengaudit kinerja bisnis **Desember 2025** untuk menjawab empat pertanyaan utama manajemen, membedah kebocoran margin, serta merumuskan strategi promosi dan operasional yang lebih menguntungkan.
 
 > 💡 **Key Takeaway:**  
-> *[Isi 1–2 kalimat ringkasan temuan paling krusial Anda di sini. Contoh: Meskipun total omzet mencapai Rp XXX juta, laba bersih tertekan oleh tingginya tingkat pembatalan sebesar XX% di area pinggiran serta margin negatif pada pesanan jarak jauh yang menggunakan promo `GRATISONGKIR`.]*
+> *[Isi 1–2 kalimat ringkasan temuan paling krusial Anda di sini. Contoh: Meskipun total omzet mencapai Rp409.472.000 juta, laba bersih tertekan oleh tingginya tingkat pembatalan sebesar 16% di area pinggiran serta margin negatif pada pesanan yang menggunakan promo `GRATISONGKIR`.]*
 
 ---
 
@@ -54,52 +54,60 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 ## 🛠️ Data Cleaning & Excel Methodology
 
 1. **Data Cleaning & Standardization:**
-   * Menghapus duplikasi transaksi berdasarkan kolom `no_pesanan` *(jika ditemukan)*.
-   * Menyeragamkan format tanggal dan waktu pada kolom `waktu_pesan`.
+   * Menghapus duplikasi transaksi berdasarkan kolom `no_pesanan`.
+   * Menyeragamkan format tanggal dan waktu pada kolom `area pelanggan, metode_bayar, dan nilai_pesanan`.
    * Memvalidasi nilai kosong (*null*) pada kolom `diskon`, `alasan_batal`, `waktu_antar_menit`, dan `rating` agar konsisten dengan status pesanan.
-2. **Data Modeling (`XLOOKUP` / `INDEX-MATCH`):**
+2. **Data Modeling (`XLOOKUP`):**
    * Menggabungkan persentase komisi dari sheet `Merchant` dan klasifikasi zona (`Inti` vs `Pinggiran`) dari sheet `Area` ke tabel utama `Pesanan`.
-3. **Feature Engineering:**
+3. **Data Enrichment:**
    * Mengekstrak kolom `Hari` dan `Jam Pemesanan` dari timestamp transaksi.
    * Membuat kolom kalkulasi `Pendapatan Komisi`, `Laba Bersih per Pesanan`, dan `Margin (%)`.
-4. **Exploratory Analysis & Dashboarding:**
-   * Menggunakan **Pivot Table** dan **Slicer** untuk agregasi multi-dimensi.
-   * Menggunakan **Conditional Formatting** untuk memetakan *heatmap* jam sibuk dan profitabilitas negatif.
+4. **Exploratory Analysis:**
+   * Menggunakan **Pivot Table** untuk agregasi.
 
 ---
 
 ## 📊 Key Insights
 
 ### 1. Ringkasan Kinerja Keuangan Desember 2025
-![Executive Dashboard](images/01_executive_dashboard.png)
+![Business Summary](images/Business Summary.png)
 
 | Metrik Utama | Nilai | Keterangan |
 | :--- | :---: | :--- |
-| **Total Pesanan Masuk** | `[X.XXX]` | `[XX,X%]` Selesai \| `[XX,X%]` Dibatalkan |
-| **Total Omzet (*GMV Selesai*)** | `Rp [XXX.XXX.XXX]` | Nilai transaksi kotor pesanan selesai |
-| **Total Pendapatan** | `Rp [XXX.XXX.XXX]` | Komisi merchant + ongkir dibayar pelanggan |
-| **Total Beban** | `Rp [XXX.XXX.XXX]` | Biaya driver + subsidi promo |
-| **Laba Bersih (*Net Profit*)** | `Rp [XX.XXX.XXX]` | **Net Margin: `[XX,X%]`** |
+| **Total Pesanan Masuk** | `[7.999]` | `[91%]` Selesai \| `[9%]` Dibatalkan |
+| **Total Omzet (*GMV Selesai*)** | `Rp [409.472.000]` | Nilai transaksi kotor pesanan selesai |
+| **Laba Bersih (*Net Profit*)** | `Rp [46.997.660]` | **Net Margin: `[11%]`** |
 
-* **Insight Utama:** *[Jelaskan secara singkat selisih antara ramainya pesanan kotor dengan pendapatan bersih yang masuk.]*
+* **Insight Utama:** *Desember Mencetak Laba Rp 47 Juta Namun Tergerus Kerugian Promo GRATISONGKIR Sebesar Rp 5,6 Juta.*
 
 ---
 
 ### 2. Analisis Waktu Puncak (*Peak Hours & Days*)
-![Peak Hours Heatmap](images/02_peak_hours_heatmap.png)
+![Peak Hours Chart](images/Peak_Hours.png)
 
-* **Hari Tersibuk:** Pesanan memuncak pada hari **[Nama Hari, misal: Jumat – Minggu]** dengan kontribusi `[XX%]` dari total transaksi mingguan.
-* **Jam Tersibuk:** Terdapat dua gelombang lonjakan utama, yaitu pukul **[XX:00 – XX:00]** (jam makan siang) dan pukul **[XX:00 – XX:00]** (jam makan malam).
-* **Dampak Cuaca:** Saat cuaca **Hujan**, volume pesanan naik/turun sebesar `[XX%]`, sementara tingkat pembatalan melonjak menjadi `[XX%]` akibat keterbatasan mitra driver.
+* **Jam Tersibuk:** Terdapat dua gelombang lonjakan utama, yaitu pukul **11:00 – 13:00** (jam makan siang) dan pukul **18:00 – 20:00]** (jam makan malam).
 
 ---
 
-### 3. Evaluasi Area: Zona Inti vs. Zona Pinggiran
-![Area Cancellation Analysis](images/03_area_cancellation_analysis.png)
+### 2. Analisis Waktu Puncak (*Peak Days*)
+![Peak Days Chart](images/Peak_Days.png)
 
-* **Perbandingan Pembatalan:** Zona Pinggiran mencatat tingkat pembatalan **`[XX,X%]`**, jauh lebih tinggi dibandingkan Zona Inti sebesar **`[XX,X%]`**.
-* **Area Paling Bermasalah:** **[Nama Area, misal: Lembang & Jatinangor]** memiliki rasio pembatalan tertinggi (`[XX%]`), didominasi oleh alasan *"[Sebutkan alasan_batal terbanyak, misal: Driver tidak ditemukan / Jarak terlalu jauh]"*.
-* **Efisiensi Pengantaran:** Rata-rata jarak di Zona Pinggiran mencapai `[X,X] km` dengan waktu antar `[XX] menit` (vs `[X,X] km` dan `[XX] menit` di Zona Inti), yang secara langsung membebani biaya driver.
+* **Hari Tersibuk:** Pesanan memuncak pada hari **Sabtu – Minggu** dengan kontribusi `56%` dari total transaksi mingguan.
+
+--
+
+### 3. Analisis Cuaca (*Weather_Impact*)
+![Table Cuaca](images/Pengaruh Cuaca.png)
+
+* **Dampak Cuaca:** Saat cuaca **Hujan**, volume pesanan naik sebesar `[11%]`, sementara tingkat pembatalan melonjak menjadi `[24%]` akibat keterbatasan mitra driver.
+
+--
+
+### 3. Evaluasi Area: Zona Inti vs. Zona Pinggiran
+![Area Cancellation Analysis](images/Area_Cancellation.png)
+
+* **Perbandingan Pembatalan:** Zona Pinggiran mencatat tingkat pembatalan **`[15.7-17.2%]`**, dua kali lebih tinggi dibandingkan Zona Inti yang berkisar **`[5.7%-9.2%]`**.
+* **Area Paling Bermasalah:** **Dayeuhkolot** memiliki rasio pembatalan tertinggi (`[17%]`)*.
 
 ---
 
