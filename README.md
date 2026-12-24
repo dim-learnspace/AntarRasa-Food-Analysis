@@ -9,7 +9,7 @@
 **Daftar Isi:** [Executive Summary](#-executive-summary) • [Business Problem](#-business-problem--objectives) • [Dataset & Logic](#dataset-logic) • [Methodology](#methodology) • [Key Insights](#-key-insights) • [Recommendations](#-actionable-recommendations) • [Struktur Repositori](#-struktur-repositori)
 
 ---
-
+<a id="-executive-summary"></a>
 ## 📌 Executive Summary
 
 Sejak 1 Juli 2025, **AntarRasa** (layanan pesan antar makanan se-Bandung Raya) melakukan dua ekspansi agresif: membuka layanan di 4 area pinggiran kota dan menggencarkan promosi akuisisi pelanggan. Meskipun volume pesanan meningkat drastis hingga Desember 2025, arus kas bersih terasa tidak sebanding dengan ramainya transaksi.
@@ -20,7 +20,7 @@ Analisis ini mengaudit kinerja bisnis **Desember 2025** untuk menjawab empat per
 > **Meskipun total omzet mencapai Rp409.472.000, laba bersih tertekan oleh tingginya tingkat pembatalan sebesar ~16% di area pinggiran serta margin negatif pada pesanan yang menggunakan promo `GRATISONGKIR`.**
 
 ---
-
+<a id="-business-problem--objectives"></a>
 ## 🎯 Business Problem & Objectives
 
 Analisis ini difokuskan untuk menjawab 4 pertanyaan bisnis utama:
@@ -73,7 +73,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
    * Menggunakan **Pivot Table** dan **Pivot Chart** untuk agregasi performa, tren waktu puncak, perbandingan wilayah, dampak cuaca, serta evaluasi profitabilitas promo.
 
 ---
-
+<a id="-key-insights"></a>
 ## 📊 Key Insights
 
 ### 1. Ringkasan Kinerja Keuangan Desember 2025
@@ -123,7 +123,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 * **Temuan `HEMAT10K`:** Berhasil menaikkan rata-rata nilai pesanan dengan keuntungan rata-rata **`Rp3.048`** per pesanan.
 
 ---
-
+<a id="-actionable-recommendations"></a>
 ## 💡 Actionable Recommendations
 
 ![Recommendation](images/Recommendation.png)
@@ -144,15 +144,15 @@ AntarRasa-Food-Analysis/
 │   ├── raw/
 │   │   └── AntarRasa_Pesanan_Desember_2025.xlsx
 │   └── processed/
-│       └── AntarRasa_Analysis_Dashboard_2025.xlsx
+│       └── Antarasa_Processed_Desember_2025.xlsx
 ├── docs/
 │   ├── Memo_Internal_012_OWN_I_2026.pdf
 │   └── Data_Dictionary.md
 ├── images/
-│   ├── Business Summary.png
+│   ├── Business_Summary.png
 │   ├── Peak_Hours.png
 │   ├── Peak_Days.png
-│   ├── Pengaruh Cuaca.png
+│   ├── Weather_Impact.png
 │   ├── Area_Cancellation.png
 │   ├── Promo_Profitability.png
 │   ├── Promo_Profitability2.png
