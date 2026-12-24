@@ -77,7 +77,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ### 1. Ringkasan Kinerja Keuangan Desember 2025
 
-![Business Summary](images/Business%20Summary.png)
+![Business Summary](images/Business_Summary.png)
 
 | Metrik Utama | Nilai | Keterangan |
 | :--- | :---: | :--- |
@@ -103,7 +103,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ### 3. Analisis Dampak Cuaca (*Weather Impact*)
 
-![Tabel Pengaruh Cuaca](images/Pengaruh%20Cuaca.png)
+![Tabel Pengaruh Cuaca](images/Pengaruh_Cuaca.png)
 
 * **Dampak Cuaca:** Saat cuaca **Hujan**, volume pesanan naik sebesar **`11%`**, tetapi tingkat pembatalan ikut melonjak menjadi **`24%`** akibat keterbatasan mitra driver.
 
