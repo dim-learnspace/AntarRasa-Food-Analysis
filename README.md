@@ -144,10 +144,9 @@ AntarRasa-Food-Analysis/
 │   ├── raw/
 │   │   └── AntarRasa_Pesanan_Desember_2025.xlsx
 │   └── processed/
-│       └── Antarasa_Processed_Desember_2025.xlsx
+│       └── AntarRasa_Processed.xlsx
 ├── docs/
-│   ├── Memo_Internal_012_OWN_I_2026.pdf
-│   └── Data_Dictionary.md
+│   └── Data_Dictionary.png
 ├── images/
 │   ├── Business_Summary.png
 │   ├── Peak_Hours.png
@@ -157,6 +156,8 @@ AntarRasa-Food-Analysis/
 │   ├── Promo_Profitability.png
 │   ├── Promo_Profitability2.png
 │   └── Recommendation.png
+├── presentation/
+│   ├── PPT-AntarRasa.pdf
 └── README.md
 ```
 
