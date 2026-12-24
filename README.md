@@ -1,7 +1,3 @@
-<p align="center">
-  <img width="571" height="62" alt="AntarRasa Banner" src="[https://github.com/user-attachments/assets/3379efce-4451-49a2-9d39-5ae75d7b7553](https://github.com/user-attachments/assets/3379efce-4451-49a2-9d39-5ae75d7b7553)" />
-</p>
-
 # 📊 Analisis Profitabilitas, Operasional Area & Efektivitas Promo AntarRasa (Desember 2025)
 
 ![Tools](https://img.shields.io/badge/Tools-Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
