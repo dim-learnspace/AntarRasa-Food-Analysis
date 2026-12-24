@@ -103,7 +103,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ### 3. Analisis Dampak Cuaca (*Weather Impact*)
 
-![Tabel Pengaruh Cuaca](images/Pengaruh_Cuaca.png)
+![Tabel Pengaruh Cuaca](images/Weather_Impact.png)
 
 * **Dampak Cuaca:** Saat cuaca **Hujan**, volume pesanan naik sebesar **`11%`**, tetapi tingkat pembatalan ikut melonjak menjadi **`24%`** akibat keterbatasan mitra driver.
 
@@ -170,4 +170,4 @@ AntarRasa-Food-Analysis/
 ## 📬 Kontak
 
 Dibuat oleh **[Ahmad Dimas Maulana]** — Data Analytics Portfolio  
-[LinkedIn]([https://linkedin.com/in/username-kamu](https://www.linkedin.com/in/ahmad-dimas-maulana-6b3aa0235 ) • [Email](mailto:dimmzofficial@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ahmad-dimas-maulana-6b3aa0235) • [Email](mailto:dimmzofficial@gmail.com)
