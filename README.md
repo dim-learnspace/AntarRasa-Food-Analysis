@@ -80,12 +80,6 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ![Business Summary](images/Business_Summary.png)
 
-| Metrik Utama | Nilai | Keterangan |
-| :--- | :---: | :--- |
-| **Total Pesanan Masuk** | `7.999` | `91%` Selesai \| `9%` Dibatalkan |
-| **Total Omzet (*GMV Selesai*)** | `Rp409.472.000` | Nilai transaksi kotor pesanan selesai |
-| **Laba Bersih (*Net Profit*)** | `Rp46.997.660` | **Net Margin: `11,5%`** (`11,48%` dibulatkan) |
-
 * **Insight Utama:** Desember mencetak laba bersih sebesar **Rp47 juta**, tetapi masih tergerus oleh kerugian dari promo `GRATISONGKIR` sebesar **Rp5,6 juta**.
 
 ---
