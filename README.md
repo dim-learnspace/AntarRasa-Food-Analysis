@@ -6,7 +6,7 @@
 
 > **Proyek End-to-End Data Analytics** menggunakan Microsoft Excel (*Data Cleaning*, `XLOOKUP`, *Pivot Table*, dan *Pivot Chart*) untuk mengevaluasi profitabilitas bersih, tingkat pembatalan di area ekspansi pinggiran kota, serta ROI promosi **AntarRasa** pada periode Desember 2025.
 
-**Daftar Isi:** [Executive Summary](#-executive-summary) • [Business Problem](#-business-problem--objectives) • [Dataset & Logic](#-dataset--business-logic) • [Methodology](#-data-cleaning--excel-methodology) • [Key Insights](#-key-insights) • [Recommendations](#-actionable-recommendations) • [Struktur Repositori](#-struktur-repositori)
+**Daftar Isi:** [Executive Summary](#-executive-summary) • [Business Problem](#-business-problem--objectives) • [Dataset & Logic](#dataset-logic) • [Methodology](#methodology) • [Key Insights](#-key-insights) • [Recommendations](#-actionable-recommendations) • [Struktur Repositori](#-struktur-repositori)
 
 ---
 
@@ -31,7 +31,7 @@ Analisis ini difokuskan untuk menjawab 4 pertanyaan bisnis utama:
 4. **ROI Promosi:** Apakah skema promo `GRATISONGKIR` dan `HEMAT10K` memberikan keuntungan bersih atau justru menggerus margin perusahaan?
 
 ---
-
+<a id="dataset-logic"></a>
 ## 🗂️ Dataset & Business Logic
 
 ### 1. Struktur Data
@@ -57,6 +57,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ---
 
+<a id="methodology"></a>
 ## 🛠️ Data Cleaning & Excel Methodology
 
 1. **Data Cleaning & Standardization:**
