@@ -92,7 +92,7 @@ Dataset berasal dari sistem internal (`AntarRasa_Pesanan_Desember_2025.xlsx`) ya
 
 ![Peak Days Chart](images/Peak_Days.png)
 
-* **Hari Tersibuk (*Peak Days*):** Pesanan memuncak pada hari **Sabtu–Minggu** dengan kontribusi **`56%`** dari total transaksi mingguan.
+* **Hari Tersibuk (*Peak Days*):** Pesanan memuncak pada hari **Sabtu–Minggu** dengan kontribusi **`39%`** dari total transaksi mingguan.
 
 ---
 
